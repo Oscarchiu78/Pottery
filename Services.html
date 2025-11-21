@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style3.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0-beta3/css/all.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <title>Serene Clay Studio</title>   
+</head>
+<body>
+    <header>
+        <div class="logo">
+            Serene Clay Studio
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="Serene Clay Studio.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+                <i class="fa fa-ban" id="toggle"></i>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="home-content">
+            <h1>One Day Trial Class</h1>
+            <p><br>Welcome to our fun-filled, immersive one-day pottery workshop, where you'll find enjoyment whether you're a beginner or a pottery enthusiast. This workshop provides a comprehensive introduction to pottery, covering both throwing and hand-shaping techniques. Whether you want to try something new or refine your existing skills, this course offers an excellent opportunity for hands-on practice and expert guidance.<br><br>If you're looking to explore pottery in a supportive and creative environment, this course is for you. Book now and begin your ceramic journey!<br><br></p>
+        </div>
+        <div class="images">
+            <div class="img-1"></div>
+            <div class="img-5"></div>
+        </div>
+    </section>
+      
+    <script>
+        gsap.from('.img-5', 1.2,{opacity:0, y:-150, delay:0.5});
+        gsap.from('h1', 1.2,{opacity:0, y:-80, delay:3.5});
+        gsap.from('p', 1.2,{opacity:0, y:-80, delay:2.8});
+    </script>
+</body>
+</html>
